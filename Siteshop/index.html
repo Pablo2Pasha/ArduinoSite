@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Інтернет-магазин</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-left">
+            <img src="logo.png" alt="Логотип" class="logo-image">
+            <button class="category" id="category-btn">Категорії</button>
+        </div>
+        <div class="header-center">
+            <input type="text" class="search-input">
+            <button class="search-btn">
+                <img src="lupa.png"  class="search-icon-image">
+            </button>
+        </div>
+        <div class="header-right">
+            <button class="cart-btn" id="cart-btn">
+                <img src="cart.png"  class="cart-icon-image">
+                <span class="cart-count-badge" id="cart-count">0</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="sidebar">
+            <button class="filter-btn" id="filter-btn">
+                <img src="filtr.png"  class="filter-icon-image">
+                <span>Фільтр</span>
+            </button>
+            <div class="filter-frame" id="filter-frame">
+                <div class="filter-options">
+                    <button class="filter-category-btn active" data-category="all">Всі товари</button>
+                    <button class="filter-category-btn" data-category="cables">Кабелі</button>
+                    <button class="filter-category-btn" data-category="sensors">Датчики</button>
+                    <button class="filter-category-btn" data-category="buttons">Кнопки</button>
+                    <button class="filter-category-btn" data-category="breadboards">Бредбоарди</button>
+                    <button class="filter-category-btn" data-category="boards">Плати</button>
+                    <button class="filter-category-btn" data-category="kits">Набори для підключення</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="products-container" id="products-container">
+            </div>
+        
+        <div class="filter-frame" id="category-frame">
+            <div class="filter-options">
+                <button class="filter-category-btn active" data-main-category="all">Всі товари</button>
+                <button class="filter-category-btn" data-main-category="components">Комплектуючі</button>
+                <button class="filter-category-btn" data-main-category="kits">Набори</button>
+            </div>
+        </div>
+    </main>
+
+    <div id="product-modal-overlay" class="modal-overlay">
+        <div id="product-modal" class="modal">
+            <button class="modal-close-btn" id="modal-close-btn">&times;</button>
+            <div id="modal-content">
+                </div>
+        </div>
+    </div>
+    
+    <div id="cart-modal-overlay" class="modal-overlay">
+        <div id="cart-modal" class="modal">
+            <button class="modal-close-btn" id="cart-modal-close-btn">&times;</button>
+            <h2 class="modal-title">Ваш кошик</h2>
+            <div id="cart-content">
+                </div>
+            <p class="cart-total" id="cart-total">Загальна сума: 0 грн</p>
+            <a href="index2.html" class="checkout-btn">Оформити замовлення</a>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
